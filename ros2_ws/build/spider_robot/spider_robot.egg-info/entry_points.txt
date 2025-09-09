@@ -1,0 +1,4 @@
+[console_scripts]
+listener = spider_robot.subscriber:main
+talker = spider_robot.publisher:main
+

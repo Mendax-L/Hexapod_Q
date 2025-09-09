@@ -1,0 +1,30 @@
+[0.535s] Invoking command in '/home/kevin/ros2_ws/src/spider_robot': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kevin/ros2_ws/build/spider_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/spider_robot build --build-base /home/kevin/ros2_ws/build/spider_robot/build install --record /home/kevin/ros2_ws/build/spider_robot/install.log --single-version-externally-managed install_data
+[0.702s] running egg_info
+[0.702s] writing ../../build/spider_robot/spider_robot.egg-info/PKG-INFO
+[0.703s] writing dependency_links to ../../build/spider_robot/spider_robot.egg-info/dependency_links.txt
+[0.703s] writing entry points to ../../build/spider_robot/spider_robot.egg-info/entry_points.txt
+[0.703s] writing requirements to ../../build/spider_robot/spider_robot.egg-info/requires.txt
+[0.704s] writing top-level names to ../../build/spider_robot/spider_robot.egg-info/top_level.txt
+[0.705s] reading manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+[0.705s] adding license file 'LICENSE'
+[0.706s] writing manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+[0.706s] running build
+[0.706s] running build_py
+[0.708s] copying spider_robot/publisher.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.708s] copying spider_robot/subscriber.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.708s] running install
+[0.708s] running install_lib
+[0.709s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/publisher.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.709s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/subscriber.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.710s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/publisher.py to publisher.cpython-310.pyc
+[0.711s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/subscriber.py to subscriber.cpython-310.pyc
+[0.711s] running install_data
+[0.712s] copying package.xml -> /home/kevin/ros2_ws/install/spider_robot/share/spider_robot
+[0.712s] running install_egg_info
+[0.714s] removing '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[0.715s] Copying ../../build/spider_robot/spider_robot.egg-info to /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info
+[0.718s] running install_scripts
+[0.733s] Installing listener script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+[0.733s] Installing talker script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+[0.733s] writing list of installed files to '/home/kevin/ros2_ws/build/spider_robot/install.log'
+[0.751s] Invoked command in '/home/kevin/ros2_ws/src/spider_robot' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kevin/ros2_ws/build/spider_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/spider_robot build --build-base /home/kevin/ros2_ws/build/spider_robot/build install --record /home/kevin/ros2_ws/build/spider_robot/install.log --single-version-externally-managed install_data
