@@ -1,0 +1,276 @@
+[0.028s] Invoking command in '/home/kevin/ros2_ws/build/motor_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kevin/ros2_ws/build/motor_interfaces -- -j2 -l2
+[0.238s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.481s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.489s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.500s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.589s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.049s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.258s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.474s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.498s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.526s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.526s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.526s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.546s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.579s] -- Added test 'lint_cmake' to check CMake code style
+[1.581s] -- Added test 'xmllint' to check XML markup files
+[1.587s] -- Configuring done
+[1.677s] -- Generating done
+[1.691s] -- Build files have been written to: /home/kevin/ros2_ws/build/motor_interfaces
+[1.712s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.723s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.127s] [  4%] Built target motor_interfaces__cpp
+[2.160s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_generator_c[0m
+[2.186s] [  6%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/motor_power_cmd__functions.c.o[0m
+[2.204s] [  6%] Built target ament_cmake_python_copy_motor_interfaces
+[2.216s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.491s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_cpp[0m
+[2.514s] [ 10%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/motor_cmd__functions.c.o[0m
+[2.523s] [ 12%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/motor_power_cmd__type_support.cpp.o[0m
+[2.577s] [ 14%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/mini_motor_cmd__functions.c.o[0m
+[2.628s] [ 17%] [32m[1mLinking C shared library libmotor_interfaces__rosidl_generator_c.so[0m
+[2.706s] [ 17%] Built target motor_interfaces__rosidl_generator_c
+[2.719s] [ 19%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.025s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[3.046s] [ 21%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/motor_power_cmd__type_support.cpp.o[0m
+[3.097s] [ 23%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/motor_cmd__type_support.cpp.o[0m
+[3.335s] [ 25%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/mini_motor_cmd__type_support.cpp.o[0m
+[3.426s] [ 27%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/motor_cmd__type_support.cpp.o[0m
+[3.582s] [ 29%] [32m[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_cpp.so[0m
+[3.676s] [ 29%] Built target motor_interfaces__rosidl_typesupport_cpp
+[3.688s] [ 31%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.833s] [ 34%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/mini_motor_cmd__type_support.cpp.o[0m
+[4.012s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_cpp[0m
+[4.031s] [ 36%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/motor_power_cmd__type_support.cpp.o[0m
+[4.166s] [ 38%] [32m[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.248s] [ 38%] Built target motor_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.422s] [ 40%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/motor_cmd__type_support.cpp.o[0m
+[4.787s] running egg_info
+[4.812s] writing motor_interfaces.egg-info/PKG-INFO
+[4.812s] writing dependency_links to motor_interfaces.egg-info/dependency_links.txt
+[4.813s] writing top-level names to motor_interfaces.egg-info/top_level.txt
+[4.832s] [ 42%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/mini_motor_cmd__type_support.cpp.o[0m
+[4.896s] reading manifest file 'motor_interfaces.egg-info/SOURCES.txt'
+[4.898s] writing manifest file 'motor_interfaces.egg-info/SOURCES.txt'
+[4.928s] [ 42%] Built target ament_cmake_python_build_motor_interfaces_egg
+[4.937s] [ 44%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.165s] [ 46%] [32m[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[5.248s] [ 46%] Built target motor_interfaces__rosidl_typesupport_introspection_cpp
+[5.260s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.303s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_c[0m
+[5.320s] [ 51%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/motor_power_cmd__type_support_c.cpp.o[0m
+[5.547s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_c[0m
+[5.561s] [ 53%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/motor_power_cmd__type_support.c.o[0m
+[5.604s] [ 55%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/motor_cmd__type_support.c.o[0m
+[5.648s] [ 57%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/motor_cmd__type_support_c.cpp.o[0m
+[5.653s] [ 59%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/mini_motor_cmd__type_support.c.o[0m
+[5.700s] [ 61%] [32m[1mLinking C shared library libmotor_interfaces__rosidl_typesupport_introspection_c.so[0m
+[5.744s] [ 61%] Built target motor_interfaces__rosidl_typesupport_introspection_c
+[5.757s] [ 63%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/mini_motor_cmd__type_support_c.cpp.o[0m
+[5.968s] [ 65%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.066s] [ 68%] [32m[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[6.142s] [ 68%] Built target motor_interfaces__rosidl_typesupport_fastrtps_c
+[6.228s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_c[0m
+[6.240s] [ 72%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/motor_cmd__type_support.cpp.o[0m
+[6.240s] [ 72%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/motor_power_cmd__type_support.cpp.o[0m
+[6.282s] [ 74%] [32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/mini_motor_cmd__type_support.cpp.o[0m
+[6.324s] [ 76%] [32m[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_c.so[0m
+[6.390s] [ 76%] Built target motor_interfaces__rosidl_typesupport_c
+[6.418s] [ 76%] Built target motor_interfaces
+[6.439s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.866s] [ 78%] Built target motor_interfaces__py
+[6.883s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_generator_py[0m
+[6.905s] [ 82%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_motor_cmd_s.c.o[0m
+[6.905s] [ 82%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_motor_power_cmd_s.c.o[0m
+[7.086s] [ 85%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_mini_motor_cmd_s.c.o[0m
+[7.181s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/motor_interfaces/libmotor_interfaces__rosidl_generator_py.so[0m
+[7.228s] [ 87%] Built target motor_interfaces__rosidl_generator_py
+[7.279s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[7.280s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[7.294s] [ 89%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.295s] [ 91%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.392s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.394s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.426s] [ 95%] Built target motor_interfaces__rosidl_typesupport_introspection_c__pyext
+[7.427s] [ 95%] Built target motor_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[7.437s] [35m[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_c__pyext[0m
+[7.450s] [ 97%] [32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[7.530s] [100%] [32m[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.562s] [100%] Built target motor_interfaces__rosidl_typesupport_c__pyext
+[7.577s] Invoked command in '/home/kevin/ros2_ws/build/motor_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kevin/ros2_ws/build/motor_interfaces -- -j2 -l2
+[7.587s] Invoking command in '/home/kevin/ros2_ws/build/motor_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/kevin/ros2_ws/build/motor_interfaces
+[7.593s] -- Install configuration: ""
+[7.630s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/rosidl_interfaces/motor_interfaces
+[7.632s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.633s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.634s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_power_cmd.h
+[7.634s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_cmd.h
+[7.634s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/mini_motor_cmd.h
+[7.634s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.635s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__functions.h
+[7.635s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__functions.c
+[7.636s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__functions.h
+[7.636s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__struct.h
+[7.636s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__functions.c
+[7.636s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__struct.h
+[7.636s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.h
+[7.637s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.h
+[7.637s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.h
+[7.637s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__struct.h
+[7.638s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__functions.c
+[7.638s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__functions.h
+[7.638s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_generator_c__visibility_control.h
+[7.638s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/library_path.sh
+[7.638s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/library_path.dsv
+[7.639s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_c.so
+[7.640s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_c.so" to ""
+[7.640s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.640s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.640s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.640s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_fastrtps_c.h
+[7.640s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_fastrtps_c.h
+[7.640s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h
+[7.640s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.641s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_c.so
+[7.641s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[7.642s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.642s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.642s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.c
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_introspection_c.h
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_introspection_c.h
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.c
+[7.642s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.c
+[7.642s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[7.643s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_c.so
+[7.643s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[7.643s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_c.so
+[7.644s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_c.so" to ""
+[7.644s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.644s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_power_cmd.hpp
+[7.644s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__builder.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__traits.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__struct.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__struct.hpp
+[7.644s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__builder.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__traits.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__traits.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__builder.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__struct.hpp
+[7.645s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/mini_motor_cmd.hpp
+[7.645s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_cmd.hpp
+[7.646s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.646s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.646s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[7.646s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.646s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[7.646s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[7.646s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[7.646s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/dds_fastrtps
+[7.647s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[7.647s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[7.648s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces
+[7.648s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg
+[7.648s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_introspection_cpp.hpp
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_introspection_cpp.hpp
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.cpp
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.cpp
+[7.648s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.cpp
+[7.651s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_cpp.so
+[7.651s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[7.653s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_cpp.so
+[7.653s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_cpp.so" to ""
+[7.653s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/pythonpath.sh
+[7.653s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/pythonpath.dsv
+[7.654s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info
+[7.654s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[7.654s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[7.657s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/libmotor_interfaces__rosidl_generator_py.so
+[7.657s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd_s.c
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd.py
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd_s.c
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd.py
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/__init__.py
+[7.657s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd.py
+[7.658s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd_s.c
+[7.658s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.658s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/__init__.py
+[7.658s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.659s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[7.659s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.660s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_c.c
+[7.712s] Listing '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces'...
+[7.712s] Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/__init__.py'...
+[7.712s] Listing '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg'...
+[7.712s] Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/__init__.py'...
+[7.712s] Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd.py'...
+[7.712s] Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd.py'...
+[7.712s] Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd.py'...
+[7.716s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.716s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[7.717s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.717s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[7.717s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.717s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[7.717s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_py.so
+[7.717s] -- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_py.so" to ""
+[7.718s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorPowerCmd.idl
+[7.718s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorCmd.idl
+[7.718s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MiniMotorCmd.idl
+[7.718s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorPowerCmd.msg
+[7.718s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorCmd.msg
+[7.718s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MiniMotorCmd.msg
+[7.718s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/package_run_dependencies/motor_interfaces
+[7.719s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/parent_prefix_path/motor_interfaces
+[7.719s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/ament_prefix_path.sh
+[7.719s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/ament_prefix_path.dsv
+[7.719s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/path.sh
+[7.720s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/path.dsv
+[7.720s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.bash
+[7.720s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.sh
+[7.720s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.zsh
+[7.720s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.dsv
+[7.720s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/package.dsv
+[7.721s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/packages/motor_interfaces
+[7.722s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cExport.cmake
+[7.722s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cExport-noconfig.cmake
+[7.723s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[7.723s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[7.724s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[7.724s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[7.725s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cExport.cmake
+[7.725s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[7.725s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cppExport.cmake
+[7.726s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[7.726s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[7.727s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[7.727s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[7.728s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cppExport.cmake
+[7.728s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_pyExport.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[7.729s] -- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfacesConfig.cmake
+[7.729s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfacesConfig-version.cmake
+[7.730s] -- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/package.xml
+[7.733s] Invoked command in '/home/kevin/ros2_ws/build/motor_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/kevin/ros2_ws/build/motor_interfaces

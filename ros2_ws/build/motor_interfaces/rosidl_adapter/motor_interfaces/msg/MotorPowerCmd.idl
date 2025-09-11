@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from motor_interfaces/msg/MotorPowerCmd.msg
+// generated code does not contain a copyright notice
+
+
+module motor_interfaces {
+  module msg {
+    struct MotorPowerCmd {
+      uint16 close_cmd_1;
+
+      uint16 close_cmd_2;
+
+      uint16 close_cmd_3;
+
+      uint16 close_cmd_4;
+
+      uint16 close_cmd_5;
+
+      uint16 close_cmd_6;
+
+      uint16 close_cmd_7;
+
+      uint16 close_cmd_8;
+
+      uint16 close_cmd_9;
+
+      uint16 close_cmd_10;
+
+      uint16 close_cmd_11;
+
+      uint16 close_cmd_12;
+    };
+  };
+};

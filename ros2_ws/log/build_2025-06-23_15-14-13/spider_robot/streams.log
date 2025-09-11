@@ -1,0 +1,50 @@
+[0.491s] Invoking command in '/home/kevin/ros2_ws/src/spider_robot': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kevin/ros2_ws/build/spider_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/spider_robot build --build-base /home/kevin/ros2_ws/build/spider_robot/build install --record /home/kevin/ros2_ws/build/spider_robot/install.log --single-version-externally-managed install_data
+[0.653s] running egg_info
+[0.654s] writing ../../build/spider_robot/spider_robot.egg-info/PKG-INFO
+[0.655s] writing dependency_links to ../../build/spider_robot/spider_robot.egg-info/dependency_links.txt
+[0.655s] writing entry points to ../../build/spider_robot/spider_robot.egg-info/entry_points.txt
+[0.655s] writing requirements to ../../build/spider_robot/spider_robot.egg-info/requires.txt
+[0.655s] writing top-level names to ../../build/spider_robot/spider_robot.egg-info/top_level.txt
+[0.657s] reading manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+[0.658s] adding license file 'LICENSE'
+[0.659s] writing manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+[0.659s] running build
+[0.659s] running build_py
+[0.661s] copying spider_robot/claw_controller.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.662s] copying spider_robot/main.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.662s] copying spider_robot/main_1101.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.662s] copying spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.662s] copying spider_robot/motion_model_manipulation.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.662s] copying spider_robot/main_multi_plane.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.663s] copying spider_robot/motion_model.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.663s] copying spider_robot/main_spider_robot.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.663s] copying spider_robot/motion_model_original.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+[0.663s] running install
+[0.664s] running install_lib
+[0.664s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/claw_controller.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.665s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/main.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.665s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/main_1101.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.665s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.666s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/motion_model_manipulation.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.666s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/main_multi_plane.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.666s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/motion_model.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.667s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/main_spider_robot.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.667s] copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/motion_model_original.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+[0.669s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/claw_controller.py to claw_controller.cpython-310.pyc
+[0.669s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/main.py to main.cpython-310.pyc
+[0.671s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/main_1101.py to main_1101.cpython-310.pyc
+[0.672s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/Ui_spider.py to Ui_spider.cpython-310.pyc
+[0.682s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/motion_model_manipulation.py to motion_model_manipulation.cpython-310.pyc
+[0.682s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/main_multi_plane.py to main_multi_plane.cpython-310.pyc
+[0.684s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/motion_model.py to motion_model.cpython-310.pyc
+[0.687s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/main_spider_robot.py to main_spider_robot.cpython-310.pyc
+[0.691s] byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/motion_model_original.py to motion_model_original.cpython-310.pyc
+[0.692s] running install_data
+[0.695s] running install_egg_info
+[0.695s] removing '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[0.697s] Copying ../../build/spider_robot/spider_robot.egg-info to /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info
+[0.699s] running install_scripts
+[0.713s] Installing listener script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+[0.714s] Installing talker script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+[0.716s] writing list of installed files to '/home/kevin/ros2_ws/build/spider_robot/install.log'
+[0.732s] Invoked command in '/home/kevin/ros2_ws/src/spider_robot' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kevin/ros2_ws/build/spider_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/spider_robot build --build-base /home/kevin/ros2_ws/build/spider_robot/build install --record /home/kevin/ros2_ws/build/spider_robot/install.log --single-version-externally-managed install_data

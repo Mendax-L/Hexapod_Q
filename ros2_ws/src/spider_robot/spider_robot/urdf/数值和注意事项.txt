@@ -1,0 +1,7 @@
+角度：0.523599，1.570796，2.617994
+
+坐标：0.099
+0 0.114315 0
+
+urdf转换xml文件，下载：https://mujoco.org/download/mujoco210-linux-x86_64.tar.gz
+https://zhuanlan.zhihu.com/p/699075829

@@ -1,0 +1,30 @@
+[0.014s] Invoking command in '/home/kevin/ros2_ws/build/motor_interfaces': CMAKE_PREFIX_PATH=/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kevin/ros2_ws/build/motor_interfaces -- -j2 -l2
+[0.065s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.087s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.119s] Traceback (most recent call last):
+[0.119s]   File "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 8, in <module>
+[0.119s]     from rosidl_generator_c import generate_c
+[0.119s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_c/__init__.py", line 15, in <module>
+[0.119s]     from rosidl_cmake import convert_camel_case_to_lower_case_underscore
+[0.119s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 24, in <module>
+[0.119s]     from rosidl_parser.parser import parse_idl_file
+[0.119s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 20, in <module>
+[0.119s]     from lark import Lark
+[0.119s] ModuleNotFoundError: No module named 'lark'
+[0.125s] gmake[2]: *** [CMakeFiles/motor_interfaces__rosidl_generator_c.dir/build.make:87: rosidl_generator_c/motor_interfaces/msg/motor_power_cmd.h] Error 1
+[0.125s] gmake[1]: *** [CMakeFiles/Makefile2:212: CMakeFiles/motor_interfaces__rosidl_generator_c.dir/all] Error 2
+[0.125s] gmake[1]: *** Waiting for unfinished jobs....
+[0.158s] Traceback (most recent call last):
+[0.158s]   File "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 8, in <module>
+[0.158s]     from rosidl_generator_cpp import generate_cpp
+[0.158s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_cpp/__init__.py", line 17, in <module>
+[0.158s]     from rosidl_cmake import generate_files
+[0.158s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 24, in <module>
+[0.159s]     from rosidl_parser.parser import parse_idl_file
+[0.159s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 20, in <module>
+[0.160s]     from lark import Lark
+[0.160s] ModuleNotFoundError: No module named 'lark'
+[0.165s] gmake[2]: *** [CMakeFiles/motor_interfaces__cpp.dir/build.make:93: rosidl_generator_cpp/motor_interfaces/msg/motor_power_cmd.hpp] Error 1
+[0.167s] gmake[1]: *** [CMakeFiles/Makefile2:317: CMakeFiles/motor_interfaces__cpp.dir/all] Error 2
+[0.167s] gmake: *** [Makefile:146: all] Error 2
+[0.224s] Invoked command in '/home/kevin/ros2_ws/build/motor_interfaces' returned '2': CMAKE_PREFIX_PATH=/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kevin/ros2_ws/build/motor_interfaces -- -j2 -l2

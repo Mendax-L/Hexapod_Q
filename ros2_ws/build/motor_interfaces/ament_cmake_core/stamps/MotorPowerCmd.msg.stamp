@@ -1,0 +1,12 @@
+uint16 close_cmd_1
+uint16 close_cmd_2
+uint16 close_cmd_3
+uint16 close_cmd_4
+uint16 close_cmd_5
+uint16 close_cmd_6
+uint16 close_cmd_7
+uint16 close_cmd_8
+uint16 close_cmd_9
+uint16 close_cmd_10
+uint16 close_cmd_11
+uint16 close_cmd_12

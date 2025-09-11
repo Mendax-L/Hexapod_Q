@@ -1,0 +1,56 @@
+[0.000000] (-) TimerEvent: {}
+[0.000996] (motor_interfaces) JobQueued: {'identifier': 'motor_interfaces', 'dependencies': OrderedDict()}
+[0.001050] (spider_robot) JobQueued: {'identifier': 'spider_robot', 'dependencies': OrderedDict()}
+[0.001065] (motor_interfaces) JobStarted: {'identifier': 'motor_interfaces'}
+[0.007206] (spider_robot) JobStarted: {'identifier': 'spider_robot'}
+[0.014541] (motor_interfaces) JobProgress: {'identifier': 'motor_interfaces', 'progress': 'cmake'}
+[0.015215] (motor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/kevin/ros2_ws/src/motor_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/kevin/ros2_ws/install/motor_interfaces'], 'cwd': '/home/kevin/ros2_ws/build/motor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:'), ('USER', 'kevin'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kevin'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1709'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=31402674ed61b666a42784d968468d44'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('COLCON_PREFIX_PATH', '/home/kevin/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kevin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kevin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kevin/anaconda3/bin:/home/kevin/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kevin/anaconda3/bin'), ('SESSION_MANAGER', 'local/virtual-machine:@/tmp/.ICE-unix/1709,unix/virtual-machine:/tmp/.ICE-unix/1709'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e70a05c7_37fb_4cf7_8081_d94d1ef25201'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.211'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/kevin/anaconda3/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/kevin/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kevin/ros2_ws/build/motor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/kevin/anaconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=31402674ed61b666a42784d968468d44'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/kevin/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble')]), 'shell': False}
+[0.028012] (motor_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099996] (-) TimerEvent: {}
+[0.137008] (motor_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.138252] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.140167] (motor_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.161216] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.200492] (-) TimerEvent: {}
+[0.277129] (motor_interfaces) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):\n'}
+[0.277267] (motor_interfaces) StderrLine: {'line': b'  execute_process(/home/kevin/anaconda3/bin/python3 -m rosidl_adapter\n'}
+[0.277311] (motor_interfaces) StderrLine: {'line': b'  --package-name motor_interfaces --arguments-file\n'}
+[0.277347] (motor_interfaces) StderrLine: {'line': b'  /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter__arguments__motor_interfaces.json\n'}
+[0.277383] (motor_interfaces) StderrLine: {'line': b'  --output-dir\n'}
+[0.277417] (motor_interfaces) StderrLine: {'line': b'  /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces\n'}
+[0.277461] (motor_interfaces) StderrLine: {'line': b'  --output-file\n'}
+[0.277496] (motor_interfaces) StderrLine: {'line': b'  /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces.idls)\n'}
+[0.277541] (motor_interfaces) StderrLine: {'line': b'  returned error code 1:\n'}
+[0.277576] (motor_interfaces) StderrLine: {'line': b'\n'}
+[0.277610] (motor_interfaces) StderrLine: {'line': b'  Traceback (most recent call last):\n'}
+[0.277643] (motor_interfaces) StderrLine: {'line': b'\n'}
+[0.277676] (motor_interfaces) StderrLine: {'line': b'    File "<frozen runpy>", line 198, in _run_module_as_main\n'}
+[0.277710] (motor_interfaces) StderrLine: {'line': b'    File "<frozen runpy>", line 88, in _run_code\n'}
+[0.277743] (motor_interfaces) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>\n'}
+[0.277777] (motor_interfaces) StderrLine: {'line': b'      sys.exit(main())\n'}
+[0.277815] (motor_interfaces) StderrLine: {'line': b'               ^^^^^^\n'}
+[0.277848] (motor_interfaces) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main\n'}
+[0.277882] (motor_interfaces) StderrLine: {'line': b'      abs_idl_file = convert_to_idl(\n'}
+[0.277915] (motor_interfaces) StderrLine: {'line': b'                     ^^^^^^^^^^^^^^^\n'}
+[0.277948] (motor_interfaces) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl\n'}
+[0.277982] (motor_interfaces) StderrLine: {'line': b'      from rosidl_adapter.msg import convert_msg_to_idl\n'}
+[0.278015] (motor_interfaces) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>\n'}
+[0.278047] (motor_interfaces) StderrLine: {'line': b'      from rosidl_adapter.resource import expand_template\n'}
+[0.278080] (motor_interfaces) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>\n'}
+[0.278133] (motor_interfaces) StderrLine: {'line': b'      import em\n'}
+[0.278170] (motor_interfaces) StderrLine: {'line': b'\n'}
+[0.278204] (motor_interfaces) StderrLine: {'line': b"  ModuleNotFoundError: No module named 'em'\n"}
+[0.278239] (motor_interfaces) StderrLine: {'line': b'\n'}
+[0.278272] (motor_interfaces) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.278306] (motor_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)\n'}
+[0.278340] (motor_interfaces) StderrLine: {'line': b'  CMakeLists.txt:20 (rosidl_generate_interfaces)\n'}
+[0.278374] (motor_interfaces) StderrLine: {'line': b'\n'}
+[0.278408] (motor_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[0.278448] (motor_interfaces) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.278494] (motor_interfaces) StdoutLine: {'line': b'See also "/home/kevin/ros2_ws/build/motor_interfaces/CMakeFiles/CMakeOutput.log".\n'}
+[0.282477] (motor_interfaces) CommandEnded: {'returncode': 1}
+[0.297417] (motor_interfaces) JobEnded: {'identifier': 'motor_interfaces', 'rc': 1}
+[0.300586] (-) TimerEvent: {}
+[0.401606] (-) TimerEvent: {}
+[0.417436] (spider_robot) JobEnded: {'identifier': 'spider_robot', 'rc': 'SIGINT'}
+[0.418540] (-) EventReactorShutdown: {}

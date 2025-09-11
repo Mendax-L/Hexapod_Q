@@ -1,0 +1,9 @@
+{
+  "package_name": "motor_interfaces",
+  "non_idl_tuples": [
+    "/home/kevin/ros2_ws/src/motor_interfaces:msg/MotorPowerCmd.msg",
+    "/home/kevin/ros2_ws/src/motor_interfaces:msg/MotorCmd.msg",
+    "/home/kevin/ros2_ws/src/motor_interfaces:msg/MiniMotorCmd.msg",
+    "/home/kevin/ros2_ws/src/motor_interfaces:msg/PwmMotorCmd.msg"
+  ]
+}

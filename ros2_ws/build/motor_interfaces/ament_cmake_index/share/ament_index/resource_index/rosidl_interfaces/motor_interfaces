@@ -1,0 +1,8 @@
+msg/MiniMotorCmd.idl
+msg/MiniMotorCmd.msg
+msg/MotorCmd.idl
+msg/MotorCmd.msg
+msg/MotorPowerCmd.idl
+msg/MotorPowerCmd.msg
+msg/PwmMotorCmd.idl
+msg/PwmMotorCmd.msg

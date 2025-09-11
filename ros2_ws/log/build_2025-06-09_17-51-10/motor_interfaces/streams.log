@@ -1,0 +1,43 @@
+[0.017s] Invoking command in '/home/kevin/ros2_ws/build/motor_interfaces': CMAKE_PREFIX_PATH=/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/kevin/ros2_ws/src/motor_interfaces -DCMAKE_INSTALL_PREFIX=/home/kevin/ros2_ws/install/motor_interfaces
+[0.027s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.136s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.137s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.139s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.160s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.276s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[0.276s]   execute_process(/home/kevin/anaconda3/bin/python3 -m rosidl_adapter
+[0.276s]   --package-name motor_interfaces --arguments-file
+[0.276s]   /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter__arguments__motor_interfaces.json
+[0.276s]   --output-dir
+[0.276s]   /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces
+[0.276s]   --output-file
+[0.276s]   /home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces.idls)
+[0.276s]   returned error code 1:
+[0.277s] 
+[0.277s]   Traceback (most recent call last):
+[0.277s] 
+[0.277s]     File "<frozen runpy>", line 198, in _run_module_as_main
+[0.277s]     File "<frozen runpy>", line 88, in _run_code
+[0.277s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.277s]       sys.exit(main())
+[0.277s]                ^^^^^^
+[0.277s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[0.277s]       abs_idl_file = convert_to_idl(
+[0.277s]                      ^^^^^^^^^^^^^^^
+[0.277s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl
+[0.277s]       from rosidl_adapter.msg import convert_msg_to_idl
+[0.277s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>
+[0.277s]       from rosidl_adapter.resource import expand_template
+[0.277s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+[0.277s]       import em
+[0.277s] 
+[0.277s]   ModuleNotFoundError: No module named 'em'
+[0.277s] 
+[0.277s] Call Stack (most recent call first):
+[0.277s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[0.277s]   CMakeLists.txt:20 (rosidl_generate_interfaces)
+[0.277s] 
+[0.277s] [0m
+[0.277s] -- Configuring incomplete, errors occurred!
+[0.277s] See also "/home/kevin/ros2_ws/build/motor_interfaces/CMakeFiles/CMakeOutput.log".
+[0.282s] Invoked command in '/home/kevin/ros2_ws/build/motor_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/kevin/ros2_ws/src/motor_interfaces -DCMAKE_INSTALL_PREFIX=/home/kevin/ros2_ws/install/motor_interfaces

@@ -1,0 +1,368 @@
+
+  <link
+    name="Link_5_1">
+    <inertial>
+      <origin
+        xyz="0.031089 1.4205E-08 7.6264E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.072883" />
+      <inertia
+        ixx="1.4991E-05"
+        ixy="-7.7952E-12"
+        ixz="4.5686E-11"
+        iyy="7.3156E-05"
+        iyz="8.8558E-11"
+        izz="6.3617E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_1"
+    type="revolute">
+    <origin
+      xyz="0 -0.114315 0"
+      rpy="0 0 -1.570796" />
+    <parent
+      link="Link_base" />
+    <child
+      link="Link_5_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.05"
+      upper="1.05"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+  <link
+    name="Link_5_2">
+    <inertial>
+      <origin
+        xyz="0.059546 6.2166E-11 -1.8526E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.59731" />
+      <inertia
+        ixx="0.00012476"
+        ixy="-1.0934E-11"
+        ixz="-1.9686E-09"
+        iyy="0.00021492"
+        iyz="-5.2116E-09"
+        izz="0.00020486" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.52941 0.54902 0.54902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_2"
+    type="revolute">
+    <origin
+      xyz="0.06 0 0"
+      rpy="1.5708 0 0" />
+    <parent
+      link="Link_5_1" />
+    <child
+      link="Link_5_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.05"
+      upper="1.05"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+  <link
+    name="Link_5_3">
+    <inertial>
+      <origin
+        xyz="0.054139 2.2163E-10 -1.9547E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.54972" />
+      <inertia
+        ixx="0.00011556"
+        ixy="5.4063E-12"
+        ixz="-1.9236E-09"
+        iyy="0.00019133"
+        iyz="-5.1811E-09"
+        izz="0.00017576" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.52941 0.54902 0.54902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_3"
+    type="revolute">
+    <origin
+      xyz="0.135 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link_5_2" />
+    <child
+      link="Link_5_3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+  <link
+    name="Link_5_4">
+    <inertial>
+      <origin
+        xyz="-0.011307 2.5881E-19 2.7756E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.014561" />
+      <inertia
+        ixx="2.8436E-06"
+        ixy="6.6209E-23"
+        ixz="2.647E-22"
+        iyy="1.5474E-06"
+        iyz="-2.4814E-23"
+        izz="1.5866E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_4"
+    type="revolute">
+    <origin
+      xyz="0.09985 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link_5_3" />
+    <child
+      link="Link_5_4" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.2"
+      upper="3.2"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+  <link
+    name="Link_5_5">
+    <inertial>
+      <origin
+        xyz="0 2.2596E-10 -2.2596E-10"
+        rpy="0 0 0" />
+      <mass
+        value="0.0023259" />
+      <inertia
+        ixx="1.9704E-08"
+        ixy="1.6846E-15"
+        ixz="1.6846E-15"
+        iyy="2.0389E-08"
+        iyz="-1.3016E-22"
+        izz="2.0389E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.52941 0.54902 0.54902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_5"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link_5_4" />
+    <child
+      link="Link_5_5" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.26"
+      upper="0.26"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+  <link
+    name="Link_5_6">
+    <inertial>
+      <origin
+        xyz="0.071602 -1.6261E-07 1.2998E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.24594" />
+      <inertia
+        ixx="0.00021098"
+        ixy="1.8041E-09"
+        ixz="-1.1823E-10"
+        iyy="0.0001753"
+        iyz="-6.6777E-10"
+        izz="0.00015418" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spider_robot/meshes/Link_1_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_5_6"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link_5_5" />
+    <child
+      link="Link_5_6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.26"
+      upper="0.26"
+      effort="5"
+      velocity="3" />
+    <dynamics
+      damping="0.01"
+      friction="0.01" />
+  </joint>
+

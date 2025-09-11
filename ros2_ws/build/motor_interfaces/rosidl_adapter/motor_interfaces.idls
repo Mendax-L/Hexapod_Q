@@ -1,0 +1,4 @@
+/home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces:msg/MotorPowerCmd.idl
+/home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces:msg/MotorCmd.idl
+/home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces:msg/MiniMotorCmd.idl
+/home/kevin/ros2_ws/build/motor_interfaces/rosidl_adapter/motor_interfaces:msg/PwmMotorCmd.idl

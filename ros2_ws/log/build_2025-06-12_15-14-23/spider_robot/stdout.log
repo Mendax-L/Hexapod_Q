@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/spider_robot/spider_robot.egg-info/PKG-INFO
+writing dependency_links to ../../build/spider_robot/spider_robot.egg-info/dependency_links.txt
+writing entry points to ../../build/spider_robot/spider_robot.egg-info/entry_points.txt
+writing requirements to ../../build/spider_robot/spider_robot.egg-info/requires.txt
+writing top-level names to ../../build/spider_robot/spider_robot.egg-info/top_level.txt
+reading manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'
+running build
+running build_py
+copying spider_robot/publisher.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+copying spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+copying spider_robot/subscriber.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot
+running install
+running install_lib
+copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/publisher.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/subscriber.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot
+byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/publisher.py to publisher.cpython-310.pyc
+byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/Ui_spider.py to Ui_spider.cpython-310.pyc
+byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/subscriber.py to subscriber.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/spider_robot/spider_robot.egg-info to /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info
+running install_scripts
+Installing listener script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+Installing talker script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot
+writing list of installed files to '/home/kevin/ros2_ws/build/spider_robot/install.log'

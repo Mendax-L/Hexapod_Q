@@ -1,0 +1,418 @@
+[0.000000] (-) TimerEvent: {}
+[0.000261] (motor_interfaces) JobQueued: {'identifier': 'motor_interfaces', 'dependencies': OrderedDict()}
+[0.000615] (spider_robot) JobQueued: {'identifier': 'spider_robot', 'dependencies': OrderedDict()}
+[0.000658] (motor_interfaces) JobStarted: {'identifier': 'motor_interfaces'}
+[0.010411] (spider_robot) JobStarted: {'identifier': 'spider_robot'}
+[0.018302] (motor_interfaces) JobProgress: {'identifier': 'motor_interfaces', 'progress': 'cmake'}
+[0.019976] (motor_interfaces) JobProgress: {'identifier': 'motor_interfaces', 'progress': 'build'}
+[0.020742] (motor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/kevin/ros2_ws/build/motor_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/kevin/ros2_ws/build/motor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:en'), ('USER', 'kevin'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kevin/ros2_ws/install/motor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kevin'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/kevin'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '1991'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/kevin/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'kevin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kevin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kevin/anaconda3/bin:/home/kevin/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kevin/anaconda3/bin'), ('SESSION_MANAGER', 'local/virtual-machine:@/tmp/.ICE-unix/1770,unix/virtual-machine:/tmp/.ICE-unix/1770'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a0cb16e0_cf1d_4c44_a1f5_3847044faf51'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.90'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/kevin/anaconda3/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/kevin/ros2_ws/install/spider_robot:/home/kevin/ros2_ws/install/motor_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/kevin/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/kevin/ros2_ws/build/motor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/kevin/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/kevin/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kevin/ros2_ws/install/motor_interfaces:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble')]), 'shell': False}
+[0.099528] (-) TimerEvent: {}
+[0.103385] (motor_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200181] (-) TimerEvent: {}
+[0.261439] (motor_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.264566] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.269869] (motor_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.300376] (-) TimerEvent: {}
+[0.319468] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.402179] (-) TimerEvent: {}
+[0.502745] (-) TimerEvent: {}
+[0.523842] (spider_robot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/spider_robot', 'build', '--build-base', '/home/kevin/ros2_ws/build/spider_robot/build', 'install', '--record', '/home/kevin/ros2_ws/build/spider_robot/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/kevin/ros2_ws/src/spider_robot', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'LANGUAGE': 'en_US:en', 'USER': 'kevin', 'LC_TIME': 'zh_CN.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/kevin/ros2_ws/install/motor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/kevin', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/kevin', 'DESKTOP_SESSION': 'ubuntu-xorg', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '1991', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/kevin/ros2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'kevin', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'kevin', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/kevin/anaconda3/bin:/home/kevin/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kevin/anaconda3/bin', 'SESSION_MANAGER': 'local/virtual-machine:@/tmp/.ICE-unix/1770,unix/virtual-machine:/tmp/.ICE-unix/1770', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a0cb16e0_cf1d_4c44_a1f5_3847044faf51', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu-xorg', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.90', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/kevin/anaconda3/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/kevin/ros2_ws/install/spider_robot:/home/kevin/ros2_ws/install/motor_interfaces:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/kevin/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu-xorg', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/kevin/ros2_ws/build/spider_robot', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'CONDA_EXE': '/home/kevin/anaconda3/bin/conda', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/kevin/ros2_ws/build/spider_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'CONDA_PREFIX': '/home/kevin/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/kevin/ros2_ws/install/motor_interfaces'}, 'shell': False}
+[0.602847] (-) TimerEvent: {}
+[0.642084] (motor_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.691352] (spider_robot) StdoutLine: {'line': b'running egg_info\n'}
+[0.691544] (spider_robot) StdoutLine: {'line': b'writing ../../build/spider_robot/spider_robot.egg-info/PKG-INFO\n'}
+[0.693451] (spider_robot) StdoutLine: {'line': b'writing dependency_links to ../../build/spider_robot/spider_robot.egg-info/dependency_links.txt\n'}
+[0.693800] (spider_robot) StdoutLine: {'line': b'writing entry points to ../../build/spider_robot/spider_robot.egg-info/entry_points.txt\n'}
+[0.694428] (spider_robot) StdoutLine: {'line': b'writing requirements to ../../build/spider_robot/spider_robot.egg-info/requires.txt\n'}
+[0.694925] (spider_robot) StdoutLine: {'line': b'writing top-level names to ../../build/spider_robot/spider_robot.egg-info/top_level.txt\n'}
+[0.696417] (spider_robot) StdoutLine: {'line': b"reading manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'\n"}
+[0.697468] (spider_robot) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.698018] (spider_robot) StdoutLine: {'line': b"writing manifest file '../../build/spider_robot/spider_robot.egg-info/SOURCES.txt'\n"}
+[0.698332] (spider_robot) StdoutLine: {'line': b'running build\n'}
+[0.698732] (spider_robot) StdoutLine: {'line': b'running build_py\n'}
+[0.699996] (spider_robot) StdoutLine: {'line': b'copying spider_robot/publisher.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot\n'}
+[0.700461] (spider_robot) StdoutLine: {'line': b'copying spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot\n'}
+[0.700562] (spider_robot) StdoutLine: {'line': b'copying spider_robot/subscriber.py -> /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot\n'}
+[0.700825] (spider_robot) StdoutLine: {'line': b'running install\n'}
+[0.701781] (spider_robot) StdoutLine: {'line': b'running install_lib\n'}
+[0.702161] (spider_robot) StdoutLine: {'line': b'copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/publisher.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot\n'}
+[0.702814] (spider_robot) StdoutLine: {'line': b'copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/Ui_spider.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot\n'}
+[0.702884] (-) TimerEvent: {}
+[0.704908] (spider_robot) StdoutLine: {'line': b'copying /home/kevin/ros2_ws/build/spider_robot/build/lib/spider_robot/subscriber.py -> /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot\n'}
+[0.705674] (spider_robot) StdoutLine: {'line': b'byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/publisher.py to publisher.cpython-310.pyc\n'}
+[0.706668] (spider_robot) StdoutLine: {'line': b'byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/Ui_spider.py to Ui_spider.cpython-310.pyc\n'}
+[0.709783] (spider_robot) StdoutLine: {'line': b'byte-compiling /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot/subscriber.py to subscriber.cpython-310.pyc\n'}
+[0.711576] (spider_robot) StdoutLine: {'line': b'running install_data\n'}
+[0.713303] (spider_robot) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.714631] (spider_robot) StdoutLine: {'line': b"removing '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.719210] (spider_robot) StdoutLine: {'line': b'Copying ../../build/spider_robot/spider_robot.egg-info to /home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages/spider_robot-0.0.0-py3.10.egg-info\n'}
+[0.725247] (spider_robot) StdoutLine: {'line': b'running install_scripts\n'}
+[0.740995] (spider_robot) StdoutLine: {'line': b'Installing listener script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot\n'}
+[0.742256] (spider_robot) StdoutLine: {'line': b'Installing talker script to /home/kevin/ros2_ws/install/spider_robot/lib/spider_robot\n'}
+[0.742895] (spider_robot) StdoutLine: {'line': b"writing list of installed files to '/home/kevin/ros2_ws/build/spider_robot/install.log'\n"}
+[0.761035] (spider_robot) CommandEnded: {'returncode': 0}
+[0.778435] (spider_robot) JobEnded: {'identifier': 'spider_robot', 'rc': 0}
+[0.794211] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.804167] (-) TimerEvent: {}
+[0.905407] (-) TimerEvent: {}
+[0.987384] (motor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.005512] (-) TimerEvent: {}
+[1.006534] (motor_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.028693] (motor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.028828] (motor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.028872] (motor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.041555] (motor_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.063215] (motor_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.064545] (motor_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.068040] (motor_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.105608] (-) TimerEvent: {}
+[1.128041] (motor_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[1.138085] (motor_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/kevin/ros2_ws/build/motor_interfaces\n'}
+[1.160903] (motor_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.171164] (motor_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.205763] (-) TimerEvent: {}
+[1.306113] (-) TimerEvent: {}
+[1.406424] (-) TimerEvent: {}
+[1.507210] (-) TimerEvent: {}
+[1.532198] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_generator_c\x1b[0m\n'}
+[1.539908] (motor_interfaces) StdoutLine: {'line': b'[  3%] Built target motor_interfaces__cpp\n'}
+[1.554943] (motor_interfaces) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/motor_power_cmd__functions.c.o\x1b[0m\n'}
+[1.577062] (motor_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_motor_interfaces\n'}
+[1.588263] (motor_interfaces) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.607805] (-) TimerEvent: {}
+[1.708192] (-) TimerEvent: {}
+[1.755234] (motor_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/motor_cmd__functions.c.o\x1b[0m\n'}
+[1.792604] (motor_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/mini_motor_cmd__functions.c.o\x1b[0m\n'}
+[1.808450] (-) TimerEvent: {}
+[1.811192] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[1.828918] (motor_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/motor_interfaces/msg/detail/pwm_motor_cmd__functions.c.o\x1b[0m\n'}
+[1.836999] (motor_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/motor_power_cmd__type_support.cpp.o\x1b[0m\n'}
+[1.872264] (motor_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libmotor_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[1.908565] (-) TimerEvent: {}
+[1.928170] (motor_interfaces) StdoutLine: {'line': b'[ 16%] Built target motor_interfaces__rosidl_generator_c\n'}
+[1.937889] (motor_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.008677] (-) TimerEvent: {}
+[2.110191] (-) TimerEvent: {}
+[2.197244] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[2.210296] (-) TimerEvent: {}
+[2.211477] (motor_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/motor_power_cmd__type_support.cpp.o\x1b[0m\n'}
+[2.236926] (motor_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[2.310406] (-) TimerEvent: {}
+[2.413626] (-) TimerEvent: {}
+[2.517311] (-) TimerEvent: {}
+[2.602580] (motor_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/mini_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[2.618182] (-) TimerEvent: {}
+[2.629071] (motor_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[2.718421] (-) TimerEvent: {}
+[2.820620] (-) TimerEvent: {}
+[2.921094] (-) TimerEvent: {}
+[2.991399] (motor_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_interfaces/msg/pwm_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[3.021185] (-) TimerEvent: {}
+[3.064434] (motor_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/mini_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[3.121294] (-) TimerEvent: {}
+[3.168883] (motor_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.212283] (motor_interfaces) StdoutLine: {'line': b'[ 30%] Built target motor_interfaces__rosidl_typesupport_cpp\n'}
+[3.220618] (motor_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_interfaces/msg/detail/dds_fastrtps/pwm_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[3.221366] (-) TimerEvent: {}
+[3.321686] (-) TimerEvent: {}
+[3.325934] (motor_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.421792] (-) TimerEvent: {}
+[3.516225] (motor_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[32m\x1b[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.521892] (-) TimerEvent: {}
+[3.579827] (motor_interfaces) StdoutLine: {'line': b'[ 36%] Built target motor_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[3.590233] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[3.604012] (motor_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/motor_power_cmd__type_support.cpp.o\x1b[0m\n'}
+[3.623189] (-) TimerEvent: {}
+[3.723546] (-) TimerEvent: {}
+[3.823907] (-) TimerEvent: {}
+[3.897482] (motor_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[3.905883] (motor_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[3.924001] (-) TimerEvent: {}
+[3.926421] (motor_interfaces) StdoutLine: {'line': b'writing motor_interfaces.egg-info/PKG-INFO\n'}
+[3.927188] (motor_interfaces) StdoutLine: {'line': b'writing dependency_links to motor_interfaces.egg-info/dependency_links.txt\n'}
+[3.927700] (motor_interfaces) StdoutLine: {'line': b'writing top-level names to motor_interfaces.egg-info/top_level.txt\n'}
+[3.986954] (motor_interfaces) StdoutLine: {'line': b"reading manifest file 'motor_interfaces.egg-info/SOURCES.txt'\n"}
+[3.991160] (motor_interfaces) StdoutLine: {'line': b"writing manifest file 'motor_interfaces.egg-info/SOURCES.txt'\n"}
+[4.012019] (motor_interfaces) StdoutLine: {'line': b'[ 40%] Built target ament_cmake_python_build_motor_interfaces_egg\n'}
+[4.019408] (motor_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/mini_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[4.024081] (-) TimerEvent: {}
+[4.124460] (-) TimerEvent: {}
+[4.186410] (motor_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[4.224565] (-) TimerEvent: {}
+[4.300986] (motor_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.324673] (-) TimerEvent: {}
+[4.426191] (-) TimerEvent: {}
+[4.430836] (motor_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[4.494082] (motor_interfaces) StdoutLine: {'line': b'[ 47%] Built target motor_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[4.503785] (motor_interfaces) StdoutLine: {'line': b'[ 49%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[4.526295] (-) TimerEvent: {}
+[4.569306] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[4.582561] (motor_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/motor_power_cmd__type_support_c.cpp.o\x1b[0m\n'}
+[4.628180] (-) TimerEvent: {}
+[4.728603] (-) TimerEvent: {}
+[4.756384] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[4.767886] (motor_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/motor_power_cmd__type_support.c.o\x1b[0m\n'}
+[4.798200] (motor_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/motor_cmd__type_support.c.o\x1b[0m\n'}
+[4.808242] (motor_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/motor_cmd__type_support_c.cpp.o\x1b[0m\n'}
+[4.828704] (-) TimerEvent: {}
+[4.832769] (motor_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/mini_motor_cmd__type_support.c.o\x1b[0m\n'}
+[4.857840] (motor_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.c.o\x1b[0m\n'}
+[4.885248] (motor_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libmotor_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.914368] (motor_interfaces) StdoutLine: {'line': b'[ 61%] Built target motor_interfaces__rosidl_typesupport_introspection_c\n'}
+[4.921445] (motor_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.928787] (-) TimerEvent: {}
+[5.029137] (-) TimerEvent: {}
+[5.030823] (motor_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/mini_motor_cmd__type_support_c.cpp.o\x1b[0m\n'}
+[5.120461] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[5.129271] (-) TimerEvent: {}
+[5.130212] (motor_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/motor_power_cmd__type_support.cpp.o\x1b[0m\n'}
+[5.157223] (motor_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[5.183297] (motor_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/mini_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[5.210045] (motor_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_interfaces/msg/pwm_motor_cmd__type_support.cpp.o\x1b[0m\n'}
+[5.229380] (-) TimerEvent: {}
+[5.232072] (motor_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[5.250168] (motor_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_interfaces/msg/detail/pwm_motor_cmd__type_support_c.cpp.o\x1b[0m\n'}
+[5.269321] (motor_interfaces) StdoutLine: {'line': b'[ 76%] Built target motor_interfaces__rosidl_typesupport_c\n'}
+[5.329561] (-) TimerEvent: {}
+[5.430000] (-) TimerEvent: {}
+[5.467139] (motor_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libmotor_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[5.530878] (-) TimerEvent: {}
+[5.538256] (motor_interfaces) StdoutLine: {'line': b'[ 78%] Built target motor_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[5.556420] (motor_interfaces) StdoutLine: {'line': b'[ 78%] Built target motor_interfaces\n'}
+[5.577669] (motor_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.631101] (-) TimerEvent: {}
+[5.731512] (-) TimerEvent: {}
+[5.832024] (-) TimerEvent: {}
+[5.933368] (-) TimerEvent: {}
+[5.967611] (motor_interfaces) StdoutLine: {'line': b'[ 80%] Built target motor_interfaces__py\n'}
+[5.979289] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_generator_py\x1b[0m\n'}
+[5.996406] (motor_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_motor_power_cmd_s.c.o\x1b[0m\n'}
+[5.996550] (motor_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_motor_cmd_s.c.o\x1b[0m\n'}
+[6.033492] (-) TimerEvent: {}
+[6.135010] (-) TimerEvent: {}
+[6.154201] (motor_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_mini_motor_cmd_s.c.o\x1b[0m\n'}
+[6.214359] (motor_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/motor_interfaces/msg/_pwm_motor_cmd_s.c.o\x1b[0m\n'}
+[6.235119] (-) TimerEvent: {}
+[6.324915] (motor_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/motor_interfaces/libmotor_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[6.335842] (-) TimerEvent: {}
+[6.385621] (motor_interfaces) StdoutLine: {'line': b'[ 89%] Built target motor_interfaces__rosidl_generator_py\n'}
+[6.407943] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[6.416028] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[6.433901] (motor_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.436477] (-) TimerEvent: {}
+[6.448345] (motor_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.536593] (-) TimerEvent: {}
+[6.612350] (motor_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.618285] (motor_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.638187] (-) TimerEvent: {}
+[6.687744] (motor_interfaces) StdoutLine: {'line': b'[ 96%] Built target motor_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.689632] (motor_interfaces) StdoutLine: {'line': b'[ 96%] Built target motor_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[6.704574] (motor_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target motor_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[6.720913] (motor_interfaces) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object CMakeFiles/motor_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.741064] (-) TimerEvent: {}
+[6.831175] (motor_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.842214] (-) TimerEvent: {}
+[6.876267] (motor_interfaces) StdoutLine: {'line': b'[100%] Built target motor_interfaces__rosidl_typesupport_c__pyext\n'}
+[6.894570] (motor_interfaces) CommandEnded: {'returncode': 0}
+[6.895220] (motor_interfaces) JobProgress: {'identifier': 'motor_interfaces', 'progress': 'install'}
+[6.906185] (motor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/kevin/ros2_ws/build/motor_interfaces'], 'cwd': '/home/kevin/ros2_ws/build/motor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:en'), ('USER', 'kevin'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kevin/ros2_ws/install/motor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kevin'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/kevin'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '1991'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/kevin/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'kevin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kevin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kevin/anaconda3/bin:/home/kevin/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kevin/anaconda3/bin'), ('SESSION_MANAGER', 'local/virtual-machine:@/tmp/.ICE-unix/1770,unix/virtual-machine:/tmp/.ICE-unix/1770'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a0cb16e0_cf1d_4c44_a1f5_3847044faf51'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.90'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/kevin/anaconda3/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/kevin/ros2_ws/install/spider_robot:/home/kevin/ros2_ws/install/motor_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/kevin/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/kevin/ros2_ws/build/motor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/kevin/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kevin/ros2_ws/install/spider_robot/lib/python3.10/site-packages:/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/kevin/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kevin/ros2_ws/install/motor_interfaces:/home/kevin/ros2_ws/install/spider_robot:/opt/ros/humble')]), 'shell': False}
+[6.925632] (motor_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.925858] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/rosidl_interfaces/motor_interfaces\n'}
+[6.926080] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.926248] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.926857] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_power_cmd.h\n'}
+[6.926968] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_cmd.h\n'}
+[6.927015] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/mini_motor_cmd.h\n'}
+[6.927058] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.928348] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__functions.h\n'}
+[6.928428] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__functions.c\n'}
+[6.932204] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__functions.h\n'}
+[6.932299] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__struct.h\n'}
+[6.932349] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__functions.c\n'}
+[6.932390] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__struct.h\n'}
+[6.932430] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.h\n'}
+[6.932512] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.h\n'}
+[6.932558] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__struct.h\n'}
+[6.932623] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.h\n'}
+[6.932681] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.h\n'}
+[6.932720] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__struct.h\n'}
+[6.932756] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__functions.h\n'}
+[6.932798] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__functions.c\n'}
+[6.932840] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__functions.h\n'}
+[6.932878] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__functions.c\n'}
+[6.932920] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/pwm_motor_cmd.h\n'}
+[6.933200] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.933242] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/library_path.sh\n'}
+[6.933278] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/library_path.dsv\n'}
+[6.934207] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_c.so\n'}
+[6.934286] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_c.so" to ""\n'}
+[6.934371] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.934474] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.934521] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.934593] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[6.934852] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[6.934895] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[6.940324] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[6.940417] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.940460] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[6.940505] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.940542] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.940578] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.940622] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.940663] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.c\n'}
+[6.940705] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.c\n'}
+[6.940745] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_introspection_c.h\n'}
+[6.940787] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h\n'}
+[6.941001] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_introspection_c.h\n'}
+[6.941064] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__rosidl_typesupport_introspection_c.h\n'}
+[6.941108] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.c\n'}
+[6.941165] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.c\n'}
+[6.941201] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.941626] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[6.941699] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.941790] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_c.so\n'}
+[6.942105] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[6.942225] (-) TimerEvent: {}
+[6.942307] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.942351] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.943183] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_power_cmd.hpp\n'}
+[6.943299] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/pwm_motor_cmd.hpp\n'}
+[6.943378] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.943451] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__builder.hpp\n'}
+[6.943570] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__traits.hpp\n'}
+[6.943693] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.hpp\n'}
+[6.943804] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__struct.hpp\n'}
+[6.944007] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__builder.hpp\n'}
+[6.944092] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__traits.hpp\n'}
+[6.944180] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.hpp\n'}
+[6.945168] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__struct.hpp\n'}
+[6.945266] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__builder.hpp\n'}
+[6.945352] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.hpp\n'}
+[6.945451] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__traits.hpp\n'}
+[6.945540] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__traits.hpp\n'}
+[6.945704] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__builder.hpp\n'}
+[6.947173] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.hpp\n'}
+[6.947668] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__struct.hpp\n'}
+[6.947761] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__struct.hpp\n'}
+[6.947832] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.947900] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/mini_motor_cmd.hpp\n'}
+[6.948687] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/motor_cmd.hpp\n'}
+[6.948843] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.948930] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.949035] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.949101] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.950189] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.950303] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.950387] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.950653] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/dds_fastrtps\n'}
+[6.950717] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.955185] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.956153] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[6.956251] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces\n'}
+[6.956295] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg\n'}
+[6.956332] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail\n'}
+[6.956375] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.956411] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.956446] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.956495] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.956545] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_cmd__type_support.cpp\n'}
+[6.956589] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/pwm_motor_cmd__type_support.cpp\n'}
+[6.956631] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/mini_motor_cmd__type_support.cpp\n'}
+[6.958145] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/include/motor_interfaces/motor_interfaces/msg/detail/motor_power_cmd__type_support.cpp\n'}
+[6.958223] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[6.958877] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[6.959515] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_cpp.so\n'}
+[6.959864] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[6.961139] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/pythonpath.sh\n'}
+[6.961205] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/pythonpath.dsv\n'}
+[6.961243] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info\n'}
+[6.961281] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[6.961317] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[6.961352] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[6.961386] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[6.961420] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces\n'}
+[6.961454] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.961578] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/libmotor_interfaces__rosidl_generator_py.so\n'}
+[6.961630] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg\n'}
+[6.962355] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd_s.c\n'}
+[6.962445] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd.py\n'}
+[6.962494] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd_s.c\n'}
+[6.962539] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd.py\n'}
+[6.962582] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_pwm_motor_cmd_s.c\n'}
+[6.962625] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/__init__.py\n'}
+[6.962663] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_pwm_motor_cmd.py\n'}
+[6.964141] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd.py\n'}
+[6.964199] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd_s.c\n'}
+[6.964237] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.964274] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/__init__.py\n'}
+[6.964310] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.964345] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.964380] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.964418] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/_motor_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[7.011072] (motor_interfaces) StdoutLine: {'line': b"Listing '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces'...\n"}
+[7.011251] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/__init__.py'...\n"}
+[7.011297] (motor_interfaces) StdoutLine: {'line': b"Listing '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg'...\n"}
+[7.011336] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/__init__.py'...\n"}
+[7.011373] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_mini_motor_cmd.py'...\n"}
+[7.011411] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_cmd.py'...\n"}
+[7.011447] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_motor_power_cmd.py'...\n"}
+[7.011493] (motor_interfaces) StdoutLine: {'line': b"Compiling '/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/msg/_pwm_motor_cmd.py'...\n"}
+[7.016318] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.016441] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[7.016492] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.016537] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[7.017149] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.017231] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/python3.12/site-packages/motor_interfaces/motor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[7.017271] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_py.so\n'}
+[7.017418] (motor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/kevin/ros2_ws/install/motor_interfaces/lib/libmotor_interfaces__rosidl_generator_py.so" to ""\n'}
+[7.018313] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorPowerCmd.idl\n'}
+[7.018502] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorCmd.idl\n'}
+[7.018558] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MiniMotorCmd.idl\n'}
+[7.018597] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/PwmMotorCmd.idl\n'}
+[7.018633] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorPowerCmd.msg\n'}
+[7.018676] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MotorCmd.msg\n'}
+[7.018710] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/MiniMotorCmd.msg\n'}
+[7.018744] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/msg/PwmMotorCmd.msg\n'}
+[7.018778] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/package_run_dependencies/motor_interfaces\n'}
+[7.021157] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/parent_prefix_path/motor_interfaces\n'}
+[7.021300] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/ament_prefix_path.sh\n'}
+[7.021357] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/ament_prefix_path.dsv\n'}
+[7.021434] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/path.sh\n'}
+[7.021483] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/environment/path.dsv\n'}
+[7.021528] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.bash\n'}
+[7.021591] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.sh\n'}
+[7.021628] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.zsh\n'}
+[7.021664] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/local_setup.dsv\n'}
+[7.021700] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/package.dsv\n'}
+[7.021738] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/ament_index/resource_index/packages/motor_interfaces\n'}
+[7.021773] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cExport.cmake\n'}
+[7.021857] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.021904] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.021948] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.022009] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.022068] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.022168] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[7.022220] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.022491] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_cppExport.cmake\n'}
+[7.024148] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.024233] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.024282] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.024322] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.024365] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[7.024407] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.024449] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_pyExport.cmake\n'}
+[7.024490] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/export_motor_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.024525] (motor_interfaces) StdoutLine: {'line': b'-- Installing: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[7.024560] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[7.024596] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[7.024630] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.027150] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.027240] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[7.027283] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.027320] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfacesConfig.cmake\n'}
+[7.027380] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/cmake/motor_interfacesConfig-version.cmake\n'}
+[7.027418] (motor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/kevin/ros2_ws/install/motor_interfaces/share/motor_interfaces/package.xml\n'}
+[7.030161] (motor_interfaces) CommandEnded: {'returncode': 0}
+[7.046258] (-) TimerEvent: {}
+[7.057492] (motor_interfaces) JobEnded: {'identifier': 'motor_interfaces', 'rc': 0}
+[7.059979] (-) EventReactorShutdown: {}

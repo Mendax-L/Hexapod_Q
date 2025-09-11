@@ -1,0 +1,11 @@
+setup.py
+motor_interfaces/__init__.py
+motor_interfaces.egg-info/PKG-INFO
+motor_interfaces.egg-info/SOURCES.txt
+motor_interfaces.egg-info/dependency_links.txt
+motor_interfaces.egg-info/top_level.txt
+motor_interfaces/msg/__init__.py
+motor_interfaces/msg/_mini_motor_cmd.py
+motor_interfaces/msg/_motor_cmd.py
+motor_interfaces/msg/_motor_power_cmd.py
+motor_interfaces/msg/_pwm_motor_cmd.py
